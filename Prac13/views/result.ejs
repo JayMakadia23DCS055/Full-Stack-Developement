@@ -1,0 +1,15 @@
+<%- include('partials/head', { title: 'Total Income' }) %>
+
+  <section class="card">
+    <h2>Your Total Income</h2>
+    <div class="summary">
+      <div class="row"><span>Source A:</span> <strong><%= income1Formatted %></strong></div>
+      <div class="row"><span>Source B:</span> <strong><%= income2Formatted %></strong></div>
+      <hr>
+      <div class="row total"><span>Total:</span> <strong><%= totalFormatted %></strong></div>
+    </div>
+
+    <a href="/" class="btn secondary">Calculate Again</a>
+  </section>
+
+<%- include('partials/footer') %>

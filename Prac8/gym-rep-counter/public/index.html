@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Gym Rep Counter</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: Arial; text-align: center; margin-top: 50px; }
+    #count { font-size: 5em; margin: 20px; }
+    button { font-size: 2em; margin: 10px; padding: 10px 20px; }
+  </style>
+</head>
+<body>
+  <h1>🏋️ Gym Rep Counter</h1>
+  <div id="count">0</div>
+  <button onclick="updateCount(-1)">➖</button>
+  <button onclick="updateCount(1)">➕</button>
+  <br><br>
+  <button onclick="resetCount()">🔄 Reset</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

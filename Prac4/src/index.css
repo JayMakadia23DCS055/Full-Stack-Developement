@@ -1,0 +1,65 @@
+/* Center the app */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f7fa;
+  margin: 0;
+  padding: 0;
+}
+
+/* Main container */
+.app-container {
+  text-align: center;
+  padding: 40px;
+}
+
+/* Counter heading */
+h1 {
+  font-size: 3rem;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+/* Welcome text */
+h2 {
+  margin-top: 40px;
+  color: #4a148c;
+}
+
+/* Buttons */
+button {
+  margin: 5px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: white;
+  background-color: #4caf50;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #388e3c;
+}
+
+/* Inputs */
+input[type="text"] {
+  padding: 8px;
+  margin-left: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+/* Output text */
+p {
+  font-size: 1.1rem;
+  color: #333;
+}
+
+/* Labels spacing */
+label {
+  display: block;
+  margin: 10px 0;
+}

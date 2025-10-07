@@ -1,0 +1,46 @@
+<%- include('partials/head', { title: 'Enter Incomes' }) %>
+
+  <% if (errors && errors.length) { %>
+    <div class="alert">
+      <strong>Please fix the following:</strong>
+      <ul>
+        <% errors.forEach(e => { %>
+          <li><%= e.msg %></li>
+        <% }) %>
+      </ul>
+    </div>
+  <% } %>
+
+  <form method="POST" action="/calculate" novalidate class="card">
+    <div class="field">
+      <label for="income1">Income from Source A</label>
+      <input
+        id="income1"
+        name="income1"
+        type="text"
+        inputmode="decimal"
+        placeholder="e.g., 50000.00"
+        value="<%= data.income1 %>"
+        aria-describedby="help1"
+        required>
+      <div id="help1" class="help">Numbers only, up to 2 decimals. Example: 12345.67</div>
+    </div>
+
+    <div class="field">
+      <label for="income2">Income from Source B</label>
+      <input
+        id="income2"
+        name="income2"
+        type="text"
+        inputmode="decimal"
+        placeholder="e.g., 15000.50"
+        value="<%= data.income2 %>"
+        aria-describedby="help2"
+        required>
+      <div id="help2" class="help">Numbers only, up to 2 decimals. Example: 890.00</div>
+    </div>
+
+    <button type="submit" class="btn">Calculate Total</button>
+  </form>
+
+<%- include('partials/footer') %>
