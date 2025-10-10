@@ -1,0 +1,134 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Event Hive Color Palette */
+    --background: 197 41% 91%; /* Soft pastel blue #dbe9ee */
+    --foreground: 0 0% 13%; /* Rich dark gray #222 */
+
+    --card: 0 0% 100%; /* White */
+    --card-foreground: 0 0% 13%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 13%;
+
+    --primary: 0 0% 20%; /* Deep charcoal #333 */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 197 30% 85%; /* Light blue accent */
+    --secondary-foreground: 0 0% 13%;
+
+    --muted: 197 20% 88%;
+    --muted-foreground: 0 0% 40%;
+
+    --accent: 197 50% 75%; /* Vibrant blue */
+    --accent-foreground: 0 0% 13%;
+
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 197 20% 80%;
+    --input: 197 20% 88%;
+    --ring: 197 50% 65%;
+
+    --radius: 0.75rem;
+
+    /* Custom Event Hive gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(197, 50%, 80%), hsl(197, 40%, 91%));
+    --gradient-overlay: linear-gradient(180deg, hsla(0, 0%, 100%, 0.95), hsla(0, 0%, 100%, 0.98));
+    
+    /* Shadows */
+    --shadow-soft: 0 4px 20px hsla(197, 30%, 50%, 0.1);
+    --shadow-medium: 0 8px 30px hsla(197, 30%, 40%, 0.15);
+    
+    /* Transitions */
+    --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 0 0% 13%;
+    --foreground: 0 0% 98%;
+
+    --card: 0 0% 18%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 0 0% 18%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 0 0% 98%;
+    --primary-foreground: 0 0% 13%;
+
+    --secondary: 197 20% 25%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 197 10% 22%;
+    --muted-foreground: 0 0% 70%;
+
+    --accent: 197 40% 35%;
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 60% 45%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 197 10% 25%;
+    --input: 197 10% 22%;
+    --ring: 197 50% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-stack, HelveticaNeueW01-55Roma, HelveticaNeueW02-55Roma, HelveticaNeueW10-55Roma, Helvetica Neue, Helvetica, Arial, sans-serif);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .scroll-zoom {
+    transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .animate-fade-in-up {
+    animation: fadeInUp 0.8s ease-out forwards;
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .menu-overlay {
+    animation: slideDown 0.4s ease-out;
+  }
+
+  @keyframes slideDown {
+    from {
+      opacity: 0;
+      transform: translateY(-20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
